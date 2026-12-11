@@ -27,9 +27,28 @@ nav a { color: navy; }
 
 .card a {
   display: inline-block;
-  padding: 4px 20px;
+  padding: 4px 12px;
   background: rgb(20, 90, 120);
   color: white;
   border-radius: 4px;
   text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;   /* logo left, menu right */
+  align-items: center;       /* vertically centered */
+  padding: 1rem 2rem;
+  background: rgb(20, 90, 120);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 1rem;               /* space between links */
 }
