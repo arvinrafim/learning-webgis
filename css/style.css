@@ -1,0 +1,12 @@
+p { color: #333; }              /* element: semua <p> */
+.highlight { color: teal; }     /* class: elemen dengan class="highlight" */
+#intro { font-size: 1.2rem; }   /* id: satu elemen dengan id="intro" */
+nav a { color: navy; }          /* descendant: <a> yang ada di dalam <nav> */
+
+body {
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background-color: #f7f7f5;
+  line-height: 1.6;
+}
+h1 { color: rgb(20, 90, 120); }
